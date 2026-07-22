@@ -1,0 +1,19 @@
+[
+  {
+    "id": "job_mrub1wfx712k",
+    "status": "failed",
+    "hash": "42e09ac5b0d3baf57b912eafb14cc36383cf1a546b5e2a83a4af9cfa859cff7e",
+    "queuedAt": "2026-07-21T07:01:22.942Z",
+    "metadata": {
+      "filename": "job_mrub1wfx712k.jpg",
+      "originalName": "OIP.jpg",
+      "size": 16840,
+      "mimeType": "image/jpeg",
+      "width": 320,
+      "height": 180
+    },
+    "error": "fetch failed",
+    "startedAt": "2026-07-21T16:54:44.634Z",
+    "completedAt": "2026-07-21T16:55:20.354Z"
+  }
+]

@@ -1,0 +1,6 @@
+{
+  "name": "Vehicle Field Image Quality Analyzer",
+  "description": "An asynchronous full-stack platform that uploads, queues, and analyzes vehicle photos from the field to detect image blur, low light, duplicates, tampering, and validate license plate format using Gemini AI.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
